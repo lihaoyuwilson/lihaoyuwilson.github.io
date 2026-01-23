@@ -1,14 +1,16 @@
 ---
 layout: archive
-title: "Portfolio"
+title: "Research & Projects"
 permalink: /portfolio/
 author_profile: true
 ---
 
 {% include base_path %}
 
+<p>Here is a collection of my academic research, system implementations, and course projects.</p>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<div class="grid__wrapper">
+  {% for post in site.portfolio reversed %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>
