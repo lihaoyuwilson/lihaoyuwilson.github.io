@@ -12,7 +12,7 @@ redirect_from:
 [View CV (Google Docs)](https://docs.google.com/document/d/1pioPRS2Hizmo3_1gWtU01PQYj9oADA6b1rAGV_nET60/edit?usp=sharing){: .btn .btn--primary}
 
 ## Education
-* **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, Jan 2026–Present
+* **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, Jan 2026 – Present
   * *Specialization:* Machine Learning
   * *Supervisor:* Prof. Mirco Ravanelli
   * *Focus:* Hyperparameter Optimization (HPO), Scaling Laws
