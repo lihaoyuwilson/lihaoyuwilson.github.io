@@ -23,7 +23,7 @@ repository               : "lihaoyuwilson/lihaoyuwilson.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "haoyu.jpg"
   name             : "Haoyu Li"
   pronouns         : # example: "he/him"  
   bio              : "Master's Student at <b>Mila</b>. Researching <b>Hyperparameter Optimization (HPO)</b>."
