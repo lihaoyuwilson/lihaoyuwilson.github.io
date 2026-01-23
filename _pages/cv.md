@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[View CV (Google Docs)]([https://docs.google.com/document/d/YOUR_LINK_HERE](https://docs.google.com/document/d/1pioPRS2Hizmo3_1gWtU01PQYj9oADA6b1rAGV_nET60/edit?usp=sharing)){: .btn .btn--primary}
+[View CV (Google Docs)](https://docs.google.com/document/d/1pioPRS2Hizmo3_1gWtU01PQYj9oADA6b1rAGV_nET60/edit?usp=sharing){: .btn .btn--primary}
 
 ## Education
 * **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, 2026–Present
@@ -28,7 +28,7 @@ redirect_from:
 *Mila / Concordia University* &nbsp;&nbsp; *(Jan 2026 – Present)*
 * *Supervisor:* Prof. Mirco Ravanelli
 * Conducting research on **hyperparameter optimization** and **scaling laws** in large-scale speech and vision models.
-* Building distributed training pipelines for comparative optimization studies.
+* Building distributed training pipelines for comparative optimization studies on **Compute Canada** clusters.
 * Preparing a manuscript on capacity-aware optimization and data-efficient scaling.
 
 **Undergraduate Research Intern**
