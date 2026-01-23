@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Haoyu Li"
   pronouns         : # example: "he/him"  
-  bio              : "Master's Student at **Mila**. Researching **Hyperparameter Optimization (HPO)**"
+  bio              : "Master's Student at <b>Mila</b>. Researching <b>Hyperparameter Optimization (HPO)</b>."
   location         : "Montreal, Canada"
   employer         : "Concordia University / Mila"
   uri              : # URL
