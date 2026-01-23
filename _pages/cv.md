@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download PDF](../files/cv.pdf){: .btn .btn--primary}
+[View CV (Google Docs)]([https://docs.google.com/document/d/YOUR_LINK_HERE](https://docs.google.com/document/d/1pioPRS2Hizmo3_1gWtU01PQYj9oADA6b1rAGV_nET60/edit?usp=sharing)){: .btn .btn--primary}
 
 ## Education
 * **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, 2026–Present
