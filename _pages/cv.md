@@ -12,15 +12,15 @@ redirect_from:
 [View CV (Google Docs)](https://docs.google.com/document/d/1pioPRS2Hizmo3_1gWtU01PQYj9oADA6b1rAGV_nET60/edit?usp=sharing){: .btn .btn--primary}
 
 ## Education
-* **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, 2026–Present
+* **M.Sc. in Computer Science (Thesis)**, Mila / Concordia University, Jan 2026–Present
   * *Specialization:* Machine Learning
   * *Supervisor:* Prof. Mirco Ravanelli
   * *Focus:* Hyperparameter Optimization (HPO), Scaling Laws
 
-* **B.Comp.Sc., Artificial Intelligence & Systems**, Concordia University, 2022–Dec 2025
+* **B.Comp.Sc., Artificial Intelligence & Systems**, Concordia University, Sep 2022 – Dec 2025
   * *GPA:* 3.85/4.3 (Dean's Honour List 2022-2023)
 
-* **Diploma of College Studies (DEC)**, Le Cégep de la Gaspésie et des Îles, 2018
+* **Diploma of College Studies (DEC)**, Le Cégep de la Gaspésie et des Îles, May 2016 - Jul 2018
   * *Focus:* Computer Science Technology
 
 ## Research Experience
@@ -45,7 +45,7 @@ redirect_from:
 
 ## Technical Skills
 * **Research Areas:** Hyperparameter Optimization (HPO), Scaling Laws, Distributed Training, Reproducibility Practices
-* **ML Frameworks:** PyTorch, SpeechBrain, Scikit-Learn, XGBoost, NumPy/Pandas
+* **ML Frameworks:** PyTorch, SpeechBrain, Scikit-Learn, NumPy/Pandas
 * **HPC & Infrastructure:** Slurm, Compute Canada, Linux/Bash Scripting, Docker
 * **Programming Languages:** Python (Advanced), C++, C, Java, SQL
 
