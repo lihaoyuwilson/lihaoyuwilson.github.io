@@ -15,7 +15,7 @@ My research focuses on **Machine Learning Systems** and **Hyperparameter Optimiz
 * **Large-Scale Experimentation** on HPC infrastructure (Compute Canada).
 * Building efficient, reproducible pipelines for deep learning.
 
-Previously, I was an Undergraduate Research Intern at Mila, where I worked on distributed training workflows. I hold a Bachelor of Computer Science from Concordia University (GPA 3.85/4.3).
+Previously, I was an Undergraduate Research Intern at Mila, where I worked on distributed training workflows. I hold a Bachelor of Computer Science from Concordia University (GPA 3.85).
 
 ### Current Research
 I am currently conducting research on **efficient model scaling** and **optimization stability**. My goal is to develop interpretable AI systems that optimize training resources without compromising performance.
