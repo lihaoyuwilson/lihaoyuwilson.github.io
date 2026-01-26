@@ -18,7 +18,7 @@ redirect_from:
   * *Focus:* Hyperparameter Optimization (HPO), Scaling Laws
 
 * **B.Comp.Sc., Artificial Intelligence & Systems**, Concordia University, Sep 2022 – Dec 2025
-  * *GPA:* 3.85/4.3 (Dean's Honour List 2022-2023)
+  * *GPA:* 3.85 (Dean's Honour List 2022-2023)
 
 * **Diploma of College Studies (DEC)**, Le Cégep de la Gaspésie et des Îles, May 2016 - Jul 2018
   * *Focus:* Computer Science Technology
