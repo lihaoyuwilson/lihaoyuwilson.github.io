@@ -5,15 +5,23 @@ layout: default
 {%- for p in all -%}{%- if p.url == page.url -%}{%- assign n = forloop.index -%}{%- endif -%}{%- endfor -%}
 {%- if n == all.size -%}{%- assign n = 0 -%}{%- endif -%}
 {%- assign next = all[n] -%}
+{%- assign parts = content | split: '<h2' -%}
 <article>
-  <div class="phead">
-    <div class="ptitle">
-      <p class="status">{{ page.status }}</p>
-      <h1>{{ page.title }}</h1>
+  <header class="phead band dark">
+    <a class="back" href="{{ '/#projects' | relative_url }}">Back to projects</a>
+    <h1>{{ page.title }}</h1>
+    <div class="over">
       <p class="lead">{{ page.excerpt }}</p>
+      <div class="meta"><p><strong>Status:</strong> {{ page.status }}</p>{{ parts[0] }}</div>
     </div>
-    <img src="{{ '/images/art/' | append: page.art | append: '.svg' | relative_url }}" alt="" width="600" height="400">
-  </div>
-  <div class="prose band">{{ content }}</div>
+  </header>
+  <div class="wide zoom"><img src="{{ '/images/art/' | append: page.art | append: '.svg' | relative_url }}" alt="" width="600" height="400"></div>
+  {%- for s in parts offset: 1 %}
+  {%- assign bits = s | split: '</h2>' %}
+  <section class="step band{% cycle '', ' dark' %}">
+    <h2{{ bits[0] }}</h2>
+    <div class="prose reveal">{{ bits[1] }}</div>
+  </section>
+  {%- endfor %}
 </article>
 <a class="next band" href="{{ next.url | relative_url }}"><span>Next project</span><strong>{{ next.title }}</strong></a>

@@ -11,9 +11,9 @@
 <meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | strip | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/images/haoyu.jpg' | absolute_url }}">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#1c3729">
 <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="preload" href="{{ '/assets/fonts/red-hat-display.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/gelasio.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
@@ -29,11 +29,11 @@
 <main>
 {{ content }}
 </main>
-<footer id="contact" class="band">
+<footer id="contact" class="band dark">
   <h2>Get in touch</h2>
-  <p>The best way to reach me is by email.</p>
   <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
   <p class="links"><a href="{{ site.github }}">GitHub</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ '/cv/' | relative_url }}">CV</a></p>
 </footer>
+<script src="{{ '/assets/reveal.js' | relative_url }}"></script>
 </body>
 </html>
