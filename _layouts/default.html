@@ -1,31 +1,39 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- assign t = page.title | default: site.title %}
+<title>{% if page.url == '/' %}{{ site.title }}{% else %}{{ t }} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ t | escape }}">
+<meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | strip | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/images/haoyu.jpg' | absolute_url }}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/red-hat-display.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="nav band">
+  <a class="me" href="{{ '/' | relative_url }}">Haoyu Li</a>
+  <nav aria-label="Main">
+    <a href="{{ '/#research' | relative_url }}">Research</a>
+    <a href="{{ '/#projects' | relative_url }}">Projects</a>
+    <a href="{{ '/#timeline' | relative_url }}">Timeline</a>
+    <a href="{{ '/cv/' | relative_url }}">CV</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer id="contact" class="band">
+  <h2>Get in touch</h2>
+  <p>The best way to reach me is by email.</p>
+  <a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <p class="links"><a href="{{ site.github }}">GitHub</a><a href="{{ site.linkedin }}">LinkedIn</a><a href="{{ '/cv/' | relative_url }}">CV</a></p>
+</footer>
+</body>
 </html>

@@ -1,0 +1,59 @@
+---
+layout: default
+title: Haoyu Li
+redirect_from:
+  - /about/
+  - /about.html
+  - /portfolio/
+---
+<section class="hero" id="top">
+  <picture>
+    <source media="(max-width: 820px)" srcset="{{ '/images/land-tall.svg' | relative_url }}">
+    <img class="land" src="{{ '/images/land-wide.svg' | relative_url }}" alt="">
+  </picture>
+  <canvas aria-hidden="true"></canvas>
+  <img class="face" src="{{ '/images/haoyu-cutout.webp' | relative_url }}" alt="Portrait of Haoyu Li" width="800" height="800">
+  <div class="intro">
+    <h1>Haoyu Li</h1>
+    <p>I am a Master's student in Computer Science at <a href="https://mila.quebec/en">Mila (Quebec AI Institute)</a> and <a href="https://www.concordia.ca">Concordia University</a>, supervised by <a href="https://mila.quebec/en/directory/mirco-ravanelli">Prof. Mirco Ravanelli</a>. I study how to tune deep learning models with less compute.</p>
+    <p class="hint"><button type="button" id="drop">Start a search</button><span>This map is a loss surface. Click anywhere on it and a search rolls down to low ground.</span></p>
+  </div>
+</section>
+
+<section class="research" id="research">
+  <img src="{{ '/images/art/runs-square.svg' | relative_url }}" alt="Illustration: many short training runs, a few longer ones, and one that gets the full budget." width="440" height="400">
+  <div>
+    <h2>Compute-efficient hyperparameter optimization</h2>
+    <p>My thesis work: using cheaper, partial training runs to decide which configurations deserve the full budget. Methods and results will appear here once published.</p>
+    <p>My work combines <strong>hyperparameter optimization</strong>, <strong>scaling laws</strong> and large-scale experiments on speech, vision and language models.</p>
+    <p class="status">Ongoing, Mila and Concordia</p>
+    <a class="btn" href="{{ '/portfolio/hpo-scaling/' | relative_url }}">About the project</a>
+  </div>
+</section>
+
+<section class="projects band" id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+  {%- assign ps = site.portfolio | sort: 'order' -%}
+  {%- for p in ps -%}{%- unless p.order == 0 %}
+    <a class="card" href="{{ p.url | relative_url }}">
+      <img src="{{ '/images/art/' | append: p.art | append: '.svg' | relative_url }}" alt="" width="600" height="400" loading="lazy">
+      <h3>{{ p.card_title | default: p.title }}</h3>
+      <p>{{ p.card }}</p>
+      <p class="status">{{ p.status }}</p>
+    </a>
+  {%- endunless -%}{%- endfor %}
+  </div>
+</section>
+
+<section class="time band" id="timeline">
+  <h2>Timeline</h2>
+  <ol>
+    <li><b>Jul 2018</b>Diploma of College Studies in Computer Science Technology, Cégep de la Gaspésie et des Îles.</li>
+    <li><b>Sep 2022</b>Started my Bachelor's at Concordia.</li>
+    <li><b>Jun 2025</b>Joined Mila as an undergraduate research intern.</li>
+    <li><b>Dec 2025</b>Completed my Bachelor of Computer Science at Concordia (GPA 3.85).</li>
+    <li class="now"><b>Jan 2026</b>Started my Master's at Mila and Concordia University.</li>
+  </ol>
+</section>
+<script src="{{ '/assets/landscape.js' | relative_url }}"></script>
