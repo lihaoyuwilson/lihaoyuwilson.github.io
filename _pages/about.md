@@ -1,36 +1,58 @@
 ---
 permalink: /
 title: "About Me"
-excerpt: "About Me"
+excerpt: "Master's student at Mila and Concordia University, working on hyperparameter optimization and efficient deep learning."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a Master's student in Computer Science at **Mila (Quebec AI Institute)** and **Concordia University**, supervised by [Prof. Mirco Ravanelli](https://mila.quebec/en/directory/mirco-ravanelli).
+I am a Master's student in Computer Science at [Mila (Quebec AI Institute)](https://mila.quebec/en) and [Concordia University](https://www.concordia.ca), supervised by [Prof. Mirco Ravanelli](https://mila.quebec/en/directory/mirco-ravanelli). I study how to tune deep learning models with less compute.
+{: .home-lead}
 
-My research focuses on **Machine Learning Systems** and **Hyperparameter Optimization (HPO)**. I am interested in:
-* **Scaling Laws** in speech and vision models.
-* **Large-Scale Experimentation** on HPC infrastructure (Compute Canada).
-* Building efficient, reproducible pipelines for deep learning.
+My work combines **hyperparameter optimization**, **scaling laws** and large-scale experiments on speech, vision and language models.
 
-Previously, I was an Undergraduate Research Intern at Mila, where I worked on distributed training workflows. I hold a Bachelor of Computer Science from Concordia University (GPA 3.85).
+## Research
 
-### Current Research
-I am currently conducting research on **efficient model scaling** and **optimization stability**. My goal is to develop interpretable AI systems that optimize training resources without compromising performance.
-*(Specific methodologies are confidential pending publication).*
+<div class="home-cards">
+  <a class="home-card" href="{{ '/portfolio/hpo-scaling/' | relative_url }}">
+    <strong>Compute-efficient hyperparameter optimization</strong>
+    <span>My thesis work: using cheaper, partial training runs to decide which configurations deserve the full budget. Methods and results will appear here once published.</span>
+    <em>Ongoing, Mila and Concordia</em>
+  </a>
+</div>
 
-### Technical Breadth & Explorations
-While my primary research focuses on system efficiency, I actively implement projects across diverse AI domains to maintain a holistic technical perspective:
-* **Computer Vision:** Investigated structural alignment in **Generative Adversarial Networks (GANs)**, comparing Conditional vs. Unconditional architectures for mapping tasks.
-* **Multi-Agent Systems:** Developed collaborative **NLP agents** capable of context sharing and complex task delegation.
-* **Game Theory:** Implemented adversarial search agents using **Minimax algorithms** and heuristic optimization.
-* **Time-Series:** Designed ensemble forecasting frameworks for meteorological data analysis.
+## Selected projects
 
-### News & Timeline
-* **Jan 2026:** Started my Master's at **Mila / Concordia University**.
-* **Dec 2025:** Completed my Bachelor's in AI & Systems (**Dean's Honour List**).
-* **Jun 2025:** Joined Mila as an Undergraduate Research Intern.
-* **Sep 2022:** Started my Bachelor of Computer Science at **Concordia University**.
-* **2018:** Obtained Diploma of College Studies (DEC) in Computer Science Technology from **Le Cégep de la Gaspésie et des Îles**.
+<div class="home-cards">
+  <a class="home-card" href="{{ '/portfolio/ai-content-detector/' | relative_url }}">
+    <strong>Generative AI detector for text and speech</strong>
+    <span>Fine-tuned RoBERTa, Whisper and Wav2Vec2 models that spot AI-generated content, tested on generators they never saw in training.</span>
+    <em>2026</em>
+  </a>
+  <a class="home-card" href="{{ '/portfolio/rcm-regression-testing/' | relative_url }}">
+    <strong>Predicting what a model update will break</strong>
+    <span>Relative Centroid Margin ranks the tests most likely to fail after a classifier learns new classes, before the update is trained.</span>
+    <em>Course project, 2026</em>
+  </a>
+</div>
+
+* [**Image-to-image translation**]({{ '/portfolio/pix2pix-gan/' | relative_url }}): a Pix2Pix conditional GAN tested on aerial maps, street scenes and building facades.
+* [**Montreal temperature forecasting**]({{ '/portfolio/weather-forecasting/' | relative_url }}): recurrent networks against gradient-boosted trees over a 24-hour horizon.
+* [**Multi-agent chatbot**]({{ '/portfolio/multi-agent-system/' | relative_url }}): questions routed to three specialist agents on a local language model.
+* [**MiniChess agent**]({{ '/portfolio/minichess-ai/' | relative_url }}): Minimax search with alpha-beta pruning.
+
+## Timeline
+
+<dl class="home-timeline">
+  <dt>Jan 2026</dt><dd>Started my Master's at Mila and Concordia University.</dd>
+  <dt>Dec 2025</dt><dd>Completed my Bachelor of Computer Science at Concordia (GPA 3.85).</dd>
+  <dt>Jun 2025</dt><dd>Joined Mila as an undergraduate research intern.</dd>
+  <dt>Sep 2022</dt><dd>Started my Bachelor's at Concordia.</dd>
+  <dt>Jul 2018</dt><dd>Diploma of College Studies in Computer Science Technology, Cégep de la Gaspésie et des Îles.</dd>
+</dl>
+
+## Contact
+
+The best way to reach me is by email at [lihaoyuwilson@gmail.com](mailto:lihaoyuwilson@gmail.com). I am also on [GitHub](https://github.com/lihaoyuwilson) and [LinkedIn](https://www.linkedin.com/in/haoyuli0505/).

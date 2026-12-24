@@ -7,10 +7,16 @@ author_profile: true
 
 {% include base_path %}
 
-<p>Here is a collection of my academic research, system implementations, and course projects.</p>
-
-<div class="grid__wrapper">
+<h2 class="archive__subtitle">Research</h2>
+<div class="project-list">
   {% for post in site.portfolio reversed %}
-    {% include archive-single.html type="grid" %}
+    {% if post.status == "Ongoing research" %}{% include archive-single.html %}{% endif %}
+  {% endfor %}
+</div>
+
+<h2 class="archive__subtitle">Projects</h2>
+<div class="project-list">
+  {% for post in site.portfolio reversed %}
+    {% unless post.status == "Ongoing research" %}{% include archive-single.html %}{% endunless %}
   {% endfor %}
 </div>

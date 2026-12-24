@@ -2,6 +2,7 @@
 title: "Adversarial AI Agent (MiniChess)"
 excerpt: "Implementation of Minimax algorithm with Alpha-Beta pruning for strategic game playing."
 collection: portfolio
+status: "Course project, 2025"
 date: 2025-04-01
 github_repo: "https://github.com/coureyk/miniChess"
 ---

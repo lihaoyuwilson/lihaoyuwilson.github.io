@@ -1,18 +1,19 @@
 ---
-title: "Ensemble Temperature Forecasting"
-excerpt: "Multi-model ensemble framework for hourly temperature prediction in Montreal."
+title: "Montreal Temperature Forecasting"
+excerpt: "Comparing recurrent networks and gradient-boosted trees for 24-hour temperature forecasts in Montreal."
 collection: portfolio
+status: "Course project, 2025"
 date: 2025-08-01
 github_repo: "https://github.com/lihaoyuwilson/Montreal-Specific-Hourly-Weather-Prediction"
 ---
 
-**Keywords:** Time-Series Analysis, Ensemble Learning, Data Engineering
+**Keywords:** Time-Series Analysis, XGBoost, Recurrent Networks
 
 ### Project Details
-Designed a robust forecasting system for Montreal's hourly temperature fluctuations, addressing the challenge of rapid local weather shifts.
+Forecasts Montreal's temperature for each of the next 24 hours from historical hourly weather records.
 
-* **Methodology:** Implemented a multi-model framework comparing single-model baselines (Linear Regression, LSTM) against **Ensemble Methods**.
-* **Engineering:** Automated the data processing pipeline to clean and normalize raw meteorological data for real-time evaluation.
-* **Results:** The ensemble approach demonstrated superior stability and reduced Mean Squared Error (MSE) compared to individual regressors in high-variance weather conditions.
+* **Models compared:** LSTM and GRU networks on seven-day sequences, one XGBoost model per forecast hour, and Prophet as a classical baseline.
+* **Tuning:** Random search with cross-validation for both the recurrent networks and XGBoost.
+* **Result:** I expected a hybrid to win, with XGBoost for the first hours and the GRU for later ones. Instead, XGBoost had the lower error at every hour, so it became the final model on its own.
 
 [View Code on GitHub](https://github.com/lihaoyuwilson/Montreal-Specific-Hourly-Weather-Prediction){: .btn .btn--info}

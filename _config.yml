@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Haoyu Li - ML Researcher"
 title_separator          : "-"
 name                     : &name "Haoyu Li"
-description              : &description "Academic portfolio of Haoyu Li. Researching Hyperparameter Optimization and ML Efficiency at Mila."   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Haoyu Li is a Master's student at Mila and Concordia University working on hyperparameter optimization and efficient deep learning."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://lihaoyuwilson.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -125,7 +125,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -143,7 +143,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
+og_image                 : "haoyu.jpg" # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
