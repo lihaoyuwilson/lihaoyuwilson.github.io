@@ -57,6 +57,8 @@ body:has(main>.hero) .me,body:has(.view:not([hidden])>.hero) .me{visibility:hidd
 .card{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:10px}
 .card .zoom{margin-bottom:12px}
 .card img{aspect-ratio:3/2;object-fit:cover}
+/* with an odd number of projects, the first one takes the full width */
+@media(min-width:601px){.card:first-child:nth-last-child(odd){grid-column:1/-1}.card:first-child:nth-last-child(odd) img{aspect-ratio:21/9}}
 .card h3{font-size:clamp(23px,2.1vw,29px)}
 .card p{max-width:34em;color:var(--soft)}
 .card .status{color:var(--link)}
